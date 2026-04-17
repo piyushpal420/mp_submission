@@ -1,0 +1,21 @@
+server:
+  port: 8081
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/major_project
+    username: postgres
+    password: pal
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+auth:
+  base-url: http://localhost:8080
+
+code-runner:
+  base-url: http://localhost:8082
